@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Dashboard</h2>
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>Campaigns</li>
+                    <li>Reports</li>
+                    <li>Settings</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">MyLogo</div>
+                <div class="user-profile">
+                    <span>Jana Priya Badveli</span>
+                    <button>Logout</button>
+                </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <div class="summary-cards">
+    <div class="card">
+        <h3>Total Clicks</h3>
+        <p id="total-clicks">0</p>
+    </div>
+    <div class="card">
+        <h3>Total Conversions</h3>
+        <p id="total-conversions">0</p>
+    </div>
+    <div class="card">
+        <h3>Top Campaigns</h3>
+        <ul id="top-campaigns-list">
+           
+        </ul>
+    </div>
+</div>
+
+
+            <!-- Charts -->
+            <div class="charts">
+                <canvas id="clicksChart"></canvas>
+                <canvas id="conversionChart"></canvas>
+            </div>
+        </div>
+    </div>
+ 
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
